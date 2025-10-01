@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1610890134 source:e:\projet c\gestion de notes\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"_lib.h"
+
+1610894084 e:\projet c\gestion de notes\_lib.h
+
+1611036936 source:e:\projet c\gestion de notes\_lib.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"_lib.h"
+
